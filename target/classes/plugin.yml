@@ -1,0 +1,13 @@
+name: KeepInventory
+version: 1.0.0
+main: com.plugins.keepinventory.KeepInventory
+api-version: '1.21'
+author: trifledmatter
+description: Allows players to selectively enable keep inventory for themselves
+
+commands:
+  keepinventory:
+    description: Toggle keep inventory for yourself
+    usage: /<command>
+    aliases: [ki]
+
